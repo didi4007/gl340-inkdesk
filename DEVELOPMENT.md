@@ -12,7 +12,7 @@
 ./verify.sh
 ```
 
-build.sh 使用 Swift、AppKit、SwiftUI 构建 dist/GL340-InkDesk。重复构建前移走旧产物。verify.sh 检查固件摘要、虚拟串口、错板与取消行为、模拟安装、传输时序、像素颜色和 CRC。真实刷新必须由用户单独验收。
+build.sh 使用 Swift、AppKit、SwiftUI 构建 dist/GL340-InkDesk。重复构建前移走旧产物。verify.sh 检查固件摘要、虚拟串口、错板与取消行为、模拟安装、传输脉宽窗口模型、像素颜色和 CRC。真实刷新必须由用户单独验收。
 
 ## 设备端
 
