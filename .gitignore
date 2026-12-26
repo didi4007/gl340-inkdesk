@@ -1,0 +1,11 @@
+/dist/
+**/build/
+**/sdkconfig
+**/sdkconfig.old
+__pycache__/
+.venv/
+.DS_Store
+._*
+.reader-id
+*.log
+*.zip

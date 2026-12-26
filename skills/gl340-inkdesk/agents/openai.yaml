@@ -1,0 +1,6 @@
+interface:
+  display_name: "GL340 墨水屏工作台"
+  short_description: "核对 GL340 接线，预览三色图和 AI 日报，按需有线传图"
+  default_prompt: "请用 $gl340-inkdesk 帮我准备三色图预览，先不要发送。"
+policy:
+  allow_implicit_invocation: false
